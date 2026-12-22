@@ -2,13 +2,15 @@
 
 Dashboard da campanha do Vila Nova no Campeonato Brasileiro Série B 2026, com comparação com os rivais goianos Atlético-GO e Goiás. O projeto cobre o fluxo completo de dados: coleta via API REST, tratamento e validação com pandas, e visualização no Power BI.
 
-> Dados até a 30ª rodada (jogos disputados entre 21/03 e 27/09/2026; dois jogos da 30ª rodada ainda não tinham sido disputados).
+> **O recorte dos dados vai até a 30ª rodada** (jogos disputados entre 21/03 e 27/09/2026; dois jogos da 30ª rodada ainda não tinham sido disputados). Os números abaixo são desse momento da competição.
+>
+> **Como terminou:** o Vila fechou a fase de pontos corridos em 3º, com 66 pontos, e [conquistou o acesso à Série A nos playoffs](https://www.correio24horas.com.br/esportes/apos-41-anos-clube-tradicional-vence-rival-em-decisao-e-garante-retorno-a-serie-a-1126), contra o Atlético-GO, um dos rivais comparados aqui.
 
 ![Visão geral do dashboard](images/visao-geral.png)
 
-## Principais insights
+## Principais insights (até a 30ª rodada)
 
-- **O Vila lidera a Série B com 54 pontos e 60% de aproveitamento**, 2 pontos à frente do 2º colocado.
+- **O Vila liderava a Série B com 54 pontos e 60% de aproveitamento**, 2 pontos à frente do 2º colocado.
 - **A campanha tem duas caras.** Em casa, o aproveitamento é de **84,4%** (12 vitórias, 2 empates e 1 derrota). Fora, cai para **35,6%**. São 48,9 pontos percentuais de diferença, e **70,4% dos pontos** vieram como mandante.
 - **O saldo de gols confirma o padrão:** +20 em casa (31 a 11) e -8 fora (12 a 20).
 - **O Atlético-GO é o rival mais regular**, com 62,2% em casa e 46,7% fora (15,6 p.p. de diferença). O Goiás tem uma diferença parecida (55,6% em casa e 37,8% fora, 17,8 p.p.), mas rende menos nos dois mandos.
@@ -88,8 +90,7 @@ Python (requests, pandas), Jupyter, Power BI (Power Query e DAX) e SportAPI via 
 
 ## Próximos passos
 
-- Incluir os próximos adversários do Vila nas rodadas 31 a 38.
-- Automatizar a coleta com GitHub Actions para atualizar a base após cada rodada.
+- Atualizar a base e o relatório com as rodadas 31 a 38 e os playoffs.
 - Adicionar estatísticas por minuto dos gols e por jogador.
 
 ---
